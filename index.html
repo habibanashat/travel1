@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="travel.css">
+    <link rel="icon" href="img2.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <title>Travel</title>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav>
+            <div class="nav_loge"><a href="#">Travel</a></div>
+            <ul class="nav_link">
+                <li class="link"><a href="#home">Home</a></li>
+                <li class="link"><a href="#Trending">Trending</a></li>
+                <li class="link"><a href="#about">about</a></li>
+                <li class="link"><a href="#How">How</a></li>
+                <li class="link"><a href="#client">Client</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+
+        <div class="section_container header_container" id="home">
+            <h1>Explore the beauty of nature Discover the new you</h1>
+            <div class="header_form">
+                <form action="/">
+
+                    <div class="input_group">
+                        <label for="destination">Where do you want to go?</label>
+                        <input type="text" placeholder="Country,ZIP" />
+                    </div>
+
+
+                    <div class="input_group">
+                        <label for="checkIn">Check In</label>
+                        <input type="text" placeholder="Choose a date" />
+                    </div>
+
+                    <div class="input_group">
+                        <label for="checkOut">check Out</label>
+                        <input type="text" placeholder="Choose a date" />
+                    </div>
+
+                    <div class="input_group">
+                        <label for="guests">Guests</label>
+                        <input type="text" placeholder="Number of guests" />
+                    </div>
+
+                    <button class="btn">CHECK AVAILABILITY</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <section class="section_container trending_container" id="Trending">
+        <div class="section_header">
+            <h2 class="section_title" >Trending Destinations</h2>
+            
+        </div>
+        <div class="trending_grid">
+            <div class="trending_card">
+                <img src="Best-Places-to-Stay-in-Paris-France-1100x711.jpg" alt="Destination 1">
+                <div class="card_content">
+                    <h3>Paris, France</h3>
+                    <p>Explore the city of lights.</p>
+                </div>
+            </div>
+            <div class="trending_card">
+                <img src="shutterstock_667925704-2.webp" alt="Destination 2">
+                <div class="card_content">
+                    <h3>Tokyo, Japan</h3>
+                    <p>Experience modern culture.</p>
+                </div>
+            </div>
+            <div class="trending_card">
+                <img src="Thailand-AYANA-Estate-Bali-73-e1673272835586.jpg" alt="Destination 3">
+                <div class="card_content">
+                    <h3>Bali, Indonesia</h3>
+                    <p>Relax on tropical beaches.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section_container about_container" id="about">
+        <div class="section_header">
+            <h2 class="section_title">About Us</h2>
+        </div>
+        <div class="about_content">
+            <p>We are a travel agency dedicated to helping you discover the world's most beautiful places. With years of experience, we provide personalized travel plans to make your adventures unforgettable.</p>
+            <img src="Germany_Country_Guide.webp" alt="About Us">
+        </div>
+    </section>
+
+    <section class="section_container how_container" id="How">
+        <div class="section_header">
+            <h2 class="section_title">How It Works</h2>
+        </div>
+        <div class="how_steps">
+            <div class="step">
+                <div class="step_icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <h3>1. Choose Destination</h3>
+                <p>Select your dream location from our curated list of amazing destinations around the world.</p>
+            </div>
+            <div class="step">
+                <div class="step_icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <h3>2. Book Your Trip</h3>
+                <p>Fill in the details, choose your dates, and confirm your booking with our secure system.</p>
+            </div>
+            <div class="step">
+                <div class="step_icon">
+                    <i class="fas fa-suitcase-rolling"></i>
+                </div>
+                <h3>3. Enjoy Your Journey</h3>
+                <p>Pack your bags, relax, and embark on your unforgettable adventure with our 24/7 support.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section_container client_container" id="client">
+        <div class="section_header">
+            <h2 class="section_title">What Our Clients Say</h2>
+        </div>
+        <div class="client_testimonials">
+            <div class="testimonial">
+                <p>"Amazing experience! Highly recommend."</p>
+                <cite>- John Doe</cite>
+            </div>
+            <div class="testimonial">
+                <p>"Best travel agency ever."</p>
+                <cite>- Jane Smith</cite>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer_content">
+            <h3>Travel Agency</h3>
+            <p>Discover your next adventure with us. We provide personalized travel plans to make your trips unforgettable.</p>
+            <div class="footer_links">
+                <a href="#home">Home</a>
+                <a href="#Trending">Trending</a>
+                <a href="#about">About</a>
+                <a href="#How">How It Works</a>
+                <a href="#client">Client</a>
+            </div>
+            <div class="footer_bottom">
+                &copy; 2024  Habiba Nashat. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="travel.js"></script>
+
+
+</body>
+
+</html>
